@@ -12,7 +12,7 @@ Docker의 기본 개념과 컨테이너화 실습 과정을 TIL(Today I Learned)
 
 - [x] **[0-common](./0-common/common_study.md)** — Git · GitHub 차이 및 저장소 초기 연결 흐름 `(2026-12-26)`
 - [x] **[1-basics](./1-basics/basics_study.md)** — Docker 원리, 이미지·컨테이너 개념 및 기본 명령어 정리 `(2026-12-26)`
-- [ ] **2-dockerfile** — 초소형 Go 서버와 첫 `Dockerfile` 작성 및 이미지 빌드
+- [x] **[2-dockerfile](./2-dockerfile/dockerfile_study.md)** — Dockerfile 작성 및 나만의 Go 서버 이미지 빌드 `(2026-12-26)`
 - [ ] **3-multistage-build** — 멀티스테이지 빌드로 Go 이미지 용량 줄이기
 - [ ] **4-volume-env** — MariaDB 데이터 보존(Volume)과 환경변수(`.env`) 주입
 - [ ] **5-docker-compose** — `docker-compose.yml`로 다중 컨테이너 한 번에 구성·통신하기
