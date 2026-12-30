@@ -15,7 +15,7 @@ Docker의 기본 개념과 컨테이너화 실습 과정을 TIL(Today I Learned)
 - [x] **[2-dockerfile](./2-dockerfile/dockerfile_study.md)** — Dockerfile 작성 및 나만의 Go 서버 이미지 빌드 `(2026-12-26)`
 - [x] **[3-multistage-build](./3-multistage-build/multistage-build_study.md)** — 멀티스테이지 빌드로 Go 서버 이미지 초경량화 `(2026-12-27)`
 - [x] **[4-volume-env](./4-volume-env/volume-env_study.md)** — MariaDB 데이터 보존(Volume)과 환경변수(.env) 주입 `(2026-12-27)`
-- [ ] **5-docker-compose** — `docker-compose.yml`로 다중 컨테이너 한 번에 구성·통신하기
+- [x] **[5-docker-compose](./5-docker-compose/docker-compose_study.md)** — docker-compose.yml로 다중 컨테이너 한 번에 구성·통신하기 `(2026-12-30)`
 
 ---
 
