@@ -1,0 +1,28 @@
+services:
+  db:
+    image: mariadb:latest
+    container_name: compose-mariadb
+    ports:
+      - "3307:3306"
+    env_file:
+      - .env
+    volumes:
+      - compose-db-data:/var/lib/mysql
+
+  app:
+    build: .
+    container_name: compose-go-app
+    ports:
+      - "8888:8888"
+    environment:
+      - DB_HOST=db
+      # 자신이 포함된 네트워크 망 안에서 통신해야 하기때문에 3306
+      - DB_PORT=3306
+      - DB_USER=${MARIADB_USER}
+      - DB_PASSWORD=${MARIADB_PASSWORD}
+      - DB_NAME=${MARIADB_DATABASE}
+    depends_on:
+      - db
+
+volumes:
+  compose-db-data:
